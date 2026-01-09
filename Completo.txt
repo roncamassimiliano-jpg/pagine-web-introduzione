@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Pagine Web - Introduzione</title>
+</head>
+<body bgcolor="#FFFFE0">
+
+    <h1 style="text-align:center;">Pagine Web</h1>
+    <img src="pagina1.jpg" alt="Titolo Pagine Web" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+    <br><br>
+
+    <h2>Chiediamoci...</h2>
+    <img src="pagina2.jpg" alt="Domande introduttive" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+    <ul>
+        <li>Cosa succede “dietro le quinte” quando apro un browser (ad esempio Google Chrome) e digito l’indirizzo di un sito?</li>
+        <li>Dove sono situate fisicamente le pagine web che visualizzo?</li>
+        <li>Come sono fatte le pagine web?</li>
+        <li>Quali modi ci sono per creare un sito web?</li>
+    </ul>
+    <br><br>
+
+    <h2>Le pagine Web</h2>
+    <ul>
+        <li>L’insieme delle pagine che si riferiscono a uno stesso ente, a uno stesso argomento o a una stessa azienda forma un <b>sito Internet</b> o <b>sito Web</b></li>
+        <li>La pagina iniziale del sito, <b>Home Page</b>, è la pagina che si apre quando l’utente Internet scrive nella casella del browser l’indirizzo Web (URL) del sito dove si trovano le pagine</li>
+        <li>Le pagine da pubblicare su Internet sono realizzate usando il linguaggio <b>HTML</b> (HyperText Markup Language, cioè linguaggio di marcatura per la formazione di ipertesti), in modo che possano essere correttamente interpretate dal browser e visualizzate in forma grafica.</li>
+    </ul>
+    <br><br>
+
+    <h2>Pagine web</h2>
+    <img src="pagina4_client_server.jpg" alt="Diagramma client-server" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+    <p>Le pagine web sono file di testo contenenti codice in linguaggio HTML che il browser interpreta per restituire all'utente la visualizzazione della pagina stessa.<br>
+    Le pagine che costituiscono un sito sono memorizzate in un computer server che le rende disponibili in rete...<br>
+    (testo completo come prima)</p>
+    <p><a href="https://it.wikipedia.org/wiki/Sistema_client/server">Link Wikipedia</a></p>
+    <br><br>
+
+    <!-- Aggiungi le altre immagini allo stesso modo sotto le sezioni corrispondenti -->
+    <h2>HTML</h2>
+    <img src="pagina5_html.jpg" alt="Spiegazione HTML" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+
+    <h2>La nostra prima pagina HTML</h2>
+    <img src="pagina7_codice.jpg" alt="Codice in Blocco Note" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+    <img src="pagina8_browser.jpg" alt="Codice e browser affiancati" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+
+    <h2>Struttura della pagina HTML</h2>
+    <img src="pagina11_struttura.jpg" alt="Diagramma struttura HTML" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+
+    <h2>Attributi e tag img</h2>
+    <img src="pagina12_img_tag.jpg" alt="Esempio tag img" style="width:100%; max-width:800px; display:block; margin:20px auto;">
+
+    <!-- Continua con le altre sezioni del testo -->
+
+</body>
+</html>
